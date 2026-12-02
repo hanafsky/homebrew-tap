@@ -3,7 +3,6 @@
 class Kura < Formula
   desc "Two-pane terminal file manager that sits beside your coding agents"
   homepage "https://hanafsky.com/Kura/"
-  version "1.5.0"
   license "MIT"
 
   on_macos do
