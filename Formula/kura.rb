@@ -7,23 +7,23 @@ class Kura < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hanafsky/Kura/releases/download/v1.7.0/kura-aarch64-apple-darwin.tar.gz"
-      sha256 "bc8ae89ba176da05413a329fc1a5dfd23b3fa0dc85ecc99ae70ae401ebca29be"
+      url "https://github.com/hanafsky/Kura/releases/download/v1.8.0/kura-aarch64-apple-darwin.tar.gz"
+      sha256 "2e0299d27599770ee7244f631006b58434d8cadb781c6c3de0d9ef0af650102f"
     end
     on_intel do
-      url "https://github.com/hanafsky/Kura/releases/download/v1.7.0/kura-x86_64-apple-darwin.tar.gz"
-      sha256 "07f563076e4f47bf4c83aef7ec8bd3efa673e8bd4ae263eab17fec0a59f52290"
+      url "https://github.com/hanafsky/Kura/releases/download/v1.8.0/kura-x86_64-apple-darwin.tar.gz"
+      sha256 "397d46705d223710082b77c201fc18930c5a366487323d0f3fbbb92f31fb4ffa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hanafsky/Kura/releases/download/v1.7.0/kura-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3247ae52d9bef844a6b9a3c308c13fe3010abfaca25b9b3ddf59b64d9c5702f1"
+      url "https://github.com/hanafsky/Kura/releases/download/v1.8.0/kura-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0631277ef99001c1b3edbb83a6e2fdd74f810365d583534a0a1cd0857bc58636"
     end
     on_intel do
-      url "https://github.com/hanafsky/Kura/releases/download/v1.7.0/kura-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "effe4799bc5680dc7d5e0a11225c25461cda84b9539fd4b2e943c2d5dd0e3e19"
+      url "https://github.com/hanafsky/Kura/releases/download/v1.8.0/kura-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "fb48969bdba4ea21029ef249cc7eddd6b16ed77f3e5107336b74e5fe287205da"
     end
   end
 
